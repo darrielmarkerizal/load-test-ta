@@ -1,0 +1,51 @@
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+
+
+Server Software:        swoole-http-server
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /api/v1/quiz-submissions/1485/answers
+Document Length:        324 bytes
+
+Concurrency Level:      50
+Time taken for tests:   13.250 seconds
+Complete requests:      500
+Failed requests:        0
+Total transferred:      283000 bytes
+Total body sent:        137500
+HTML transferred:       162000 bytes
+Requests per second:    37.74 [#/sec] (mean)
+Time per request:       1325.026 [ms] (mean)
+Time per request:       26.501 [ms] (mean, across all concurrent requests)
+Transfer rate:          20.86 [Kbytes/sec] received
+                        10.13 kb/s sent
+                        30.99 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.6      0       3
+Processing:    39 1272 414.1   1181    2399
+Waiting:       36 1272 414.0   1180    2398
+Total:         39 1272 413.8   1181    2399
+
+Percentage of the requests served within a certain time (ms)
+  50%   1181
+  66%   1298
+  75%   1329
+  80%   1468
+  90%   1954
+  95%   2182
+  98%   2322
+  99%   2345
+ 100%   2399 (longest request)

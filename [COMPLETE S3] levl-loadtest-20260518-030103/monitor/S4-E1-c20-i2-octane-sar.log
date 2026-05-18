@@ -1,0 +1,25 @@
+Linux 5.15.0-171-generic (LEVL-VPS) 	05/18/26 	_x86_64_	(2 CPU)
+
+03:01:26        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:27        all     74.87      0.00     14.87      0.00      0.00     10.26
+
+03:01:26    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:27       253564   1772092   1643928     41.04     56184   1790424   2675444     66.79    488840   2870628       348
+
+03:01:27        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:28        all     74.62      0.00     10.15      0.51      0.51     14.21
+
+03:01:27    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:28       253564   1772100   1643988     41.04     56184   1790436   2658268     66.36    489004   2867444       344
+
+03:01:28        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:29        all     70.62      0.00     13.92      0.52      0.00     14.95
+
+03:01:28    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:29       253564   1772128   1643928     41.04     56192   1790456   2660332     66.41    489008   2870232       344
+
+03:01:29        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:30        all     69.04      0.00     17.77      0.00      0.51     12.69
+
+03:01:29    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:30       253564   1772212   1643760     41.04     56192   1790540   2662732     66.47    489040   2871944       332

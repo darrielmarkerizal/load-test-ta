@@ -1,0 +1,31 @@
+Linux 5.15.0-171-generic (LEVL-VPS) 	05/18/26 	_x86_64_	(2 CPU)
+
+03:01:13        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:14        all     67.17      0.00     22.22      0.51      1.01      9.09
+
+03:01:13    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:14       258828   1776808   1640444     40.95     55920   1790140   2691560     67.19    485932   2875596       272
+
+03:01:14        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:15        all     69.43      0.00     19.69      0.00      0.00     10.88
+
+03:01:14    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:15       254544   1772524   1644776     41.06     55920   1790140   2665632     66.55    487468   2866988       272
+
+03:01:15        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:16        all     72.92      0.00     13.54      0.00      0.52     13.02
+
+03:01:15    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:16       254544   1772532   1644780     41.06     55920   1790148   2664360     66.51    487576   2866608       272
+
+03:01:16        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:17        all     71.86      0.00     20.10      0.00      0.00      8.04
+
+03:01:16    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:17       254544   1772596   1644604     41.06     55936   1790196   2668456     66.62    487668   2866972       272
+
+03:01:17        CPU     %user     %nice   %system   %iowait    %steal     %idle
+03:01:18        all     73.71      0.00     12.37      0.00      1.03     12.89
+
+03:01:17    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+03:01:18       254544   1772604   1644556     41.06     55936   1790204   2668456     66.62    487672   2867788       272
