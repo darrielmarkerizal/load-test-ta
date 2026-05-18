@@ -1,0 +1,45 @@
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        swoole-http-server
+Server Hostname:        127.0.0.1
+Server Port:            8000
+
+Document Path:          /api/v1/benchmark/users
+Document Length:        77 bytes
+
+Concurrency Level:      10
+Time taken for tests:   6.083 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      32300 bytes
+Total body sent:        22900
+HTML transferred:       7700 bytes
+Requests per second:    16.44 [#/sec] (mean)
+Time per request:       608.337 [ms] (mean)
+Time per request:       60.834 [ms] (mean, across all concurrent requests)
+Transfer rate:          5.19 [Kbytes/sec] received
+                        3.68 kb/s sent
+                        8.86 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:    97  577 117.7    610     711
+Waiting:       97  576 117.7    610     710
+Total:         97  577 117.6    611     711
+
+Percentage of the requests served within a certain time (ms)
+  50%    611
+  66%    632
+  75%    654
+  80%    665
+  90%    682
+  95%    687
+  98%    704
+  99%    711
+ 100%    711 (longest request)

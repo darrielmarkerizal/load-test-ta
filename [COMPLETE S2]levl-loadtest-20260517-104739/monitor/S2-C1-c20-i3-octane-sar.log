@@ -1,0 +1,61 @@
+Linux 5.15.0-171-generic (LEVL-VPS) 	05/17/26 	_x86_64_	(2 CPU)
+
+10:48:55        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:48:56        all     75.25      0.00     18.81      0.00      0.50      5.45
+
+10:48:55    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:48:56       772176   1908468   1508712     37.66    104132   1308520   2555476     63.80    825188   1962116       496
+
+10:48:56        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:48:57        all     75.76      0.00     16.16      0.00      0.00      8.08
+
+10:48:56    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:48:57       772176   1908468   1508684     37.66    104136   1308516   2544596     63.52    825196   1962012       496
+
+10:48:57        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:48:58        all     78.17      0.00     14.72      0.00      0.00      7.11
+
+10:48:57    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:48:58       772176   1908476   1508572     37.66    104136   1308528   2545372     63.54    825196   1963492       504
+
+10:48:58        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:48:59        all     76.88      0.00     15.08      0.00      0.00      8.04
+
+10:48:58    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:48:59       804184   1940484   1476388     36.86    104136   1308528   2532576     63.22    825196   1952768       484
+
+10:48:59        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:49:00        all     78.61      0.00     15.92      0.00      0.00      5.47
+
+10:48:59    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:49:00       798892   1935192   1481532     36.99    104136   1308532   2541276     63.44    825196   1958656       300
+
+10:49:00        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:49:01        all     67.34      0.00     17.59      0.00      6.53      8.54
+
+10:49:00    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:49:01       795620   1931924   1484720     37.07    104136   1308536   2545944     63.56    825196   1962624       404
+
+10:49:01        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:49:02        all     78.11      0.00     19.90      0.00      1.49      0.50
+
+10:49:01    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:49:02       772200   1908508   1508036     37.65    104136   1308544   2578884     64.38    825220   1983300       448
+
+10:49:02        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:49:03        all     81.91      0.00     14.57      0.00      3.52      0.00
+
+10:49:02    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:49:03       725340   1861656   1554776     38.81    104136   1308556   2640268     65.91    825212   2046392       292
+
+10:49:03        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:49:04        all     81.00      0.00     17.50      0.00      1.50      0.00
+
+10:49:03    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:49:04       764428   1900748   1515700     37.84    104136   1308552   2603828     65.00    825204   2007804       296
+
+10:49:04        CPU     %user     %nice   %system   %iowait    %steal     %idle
+10:49:05        all     82.50      0.00     16.00      0.00      1.50      0.00
+
+10:49:04    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+10:49:05       716548   1852868   1563528     39.03    104136   1308560   2652796     66.23    825204   2055816       296

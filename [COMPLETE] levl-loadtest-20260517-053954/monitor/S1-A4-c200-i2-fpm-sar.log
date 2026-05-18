@@ -1,0 +1,943 @@
+Linux 5.15.0-171-generic (LEVL-VPS) 	05/17/26 	_x86_64_	(2 CPU)
+
+05:54:19        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:20        all     80.00      0.00     17.00      0.00      0.00      3.00
+
+05:54:19    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:20       310308   1860736   1567184     39.12     60528   1742976   2508512     62.62    526748   2687060       176
+
+05:54:20        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:21        all     83.84      0.00     16.16      0.00      0.00      0.00
+
+05:54:20    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:21       310180   1860648   1567180     39.12     60528   1742984   2525800     63.05    526780   2690976       264
+
+05:54:21        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:22        all     84.16      0.00     15.35      0.00      0.00      0.50
+
+05:54:21    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:22       313320   1863792   1563984     39.04     60528   1742988   2531988     63.21    526768   2694516       148
+
+05:54:22        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:23        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:54:22    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:23       313612   1864076   1563712     39.04     60528   1742996   2531988     63.21    526768   2694608       184
+
+05:54:23        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:24        all     87.50      0.00     12.50      0.00      0.00      0.00
+
+05:54:23    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:24       312776   1863272   1564496     39.06     60532   1743008   2531988     63.21    526772   2694632       236
+
+05:54:24        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:25        all     83.42      0.00     16.08      0.00      0.50      0.00
+
+05:54:24    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:25       313528   1864016   1563768     39.04     60532   1743016   2533260     63.24    526772   2695040       124
+
+05:54:25        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:26        all     83.42      0.00     16.58      0.00      0.00      0.00
+
+05:54:25    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:26       312992   1863472   1564180     39.05     60532   1743024   2533260     63.24    526788   2695144       156
+
+05:54:26        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:27        all     83.00      0.00     16.50      0.00      0.00      0.50
+
+05:54:26    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:27       313272   1863776   1563792     39.04     60532   1743032   2531988     63.21    526780   2694652       244
+
+05:54:27        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:28        all     83.08      0.00     16.92      0.00      0.00      0.00
+
+05:54:27    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:28       313068   1863596   1563976     39.04     60532   1743040   2531988     63.21    526780   2694664       328
+
+05:54:28        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:29        all     85.43      0.00     14.07      0.00      0.50      0.00
+
+05:54:28    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:29       312748   1863284   1564304     39.05     60532   1743048   2535892     63.31    526780   2696576       184
+
+05:54:29        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:30        all     82.59      0.00     16.92      0.00      0.00      0.50
+
+05:54:29    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:30       312500   1863048   1564532     39.06     60532   1743060   2531988     63.21    526780   2694864       376
+
+05:54:30        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:31        all     86.50      0.00     13.50      0.00      0.00      0.00
+
+05:54:30    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:31       312048   1862600   1564948     39.07     60532   1743080   2531988     63.21    526776   2694812       516
+
+05:54:31        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:32        all     82.91      0.00     17.09      0.00      0.00      0.00
+
+05:54:31    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:32       310964   1861540   1566060     39.10     60532   1743088   2531988     63.21    526776   2694924       348
+
+05:54:32        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:33        all     83.25      0.00     16.26      0.00      0.00      0.49
+
+05:54:32    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:33       311428   1862012   1565580     39.08     60532   1743096   2531988     63.21    526776   2694840       544
+
+05:54:33        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:34        all     84.42      0.00     15.58      0.00      0.00      0.00
+
+05:54:33    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:34       311564   1862164   1565480     39.08     60540   1743108   2535892     63.31    526788   2696704       612
+
+05:54:34        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:35        all     85.57      0.00     14.43      0.00      0.00      0.00
+
+05:54:34    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:35       312304   1862916   1564676     39.06     60540   1743116   2536232     63.32    526788   2697120       312
+
+05:54:35        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:36        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:54:35    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:36       312160   1862780   1564812     39.06     60540   1743124   2531988     63.21    526784   2694912       412
+
+05:54:36        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:37        all     86.93      0.00     13.07      0.00      0.00      0.00
+
+05:54:36    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:37       311980   1862608   1565032     39.07     60540   1743132   2531988     63.21    526784   2694924       500
+
+05:54:37        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:38        all     84.92      0.00     15.08      0.00      0.00      0.00
+
+05:54:37    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:38       311432   1862068   1565588     39.08     60540   1743140   2531988     63.21    526784   2694948       388
+
+05:54:38        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:39        all     83.58      0.00     16.42      0.00      0.00      0.00
+
+05:54:38    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:39       312044   1862692   1564964     39.07     60540   1743152   2531988     63.21    526784   2694964       480
+
+05:54:39        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:40        all     84.42      0.00     15.58      0.00      0.00      0.00
+
+05:54:39    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:40       312696   1863352   1564304     39.05     60540   1743160   2532120     63.21    526784   2695076       568
+
+05:54:40        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:41        all     82.41      0.00     17.59      0.00      0.00      0.00
+
+05:54:40    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:41       312764   1863432   1564224     39.05     60540   1743172   2532120     63.21    526784   2695108       456
+
+05:54:41        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:42        all     85.57      0.00     14.43      0.00      0.00      0.00
+
+05:54:41    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:42       312564   1863224   1564472     39.06     60540   1743180   2532120     63.21    526784   2695128       488
+
+05:54:42        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:43        all     84.58      0.00     15.42      0.00      0.00      0.00
+
+05:54:42    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:43       311908   1862576   1565120     39.07     60540   1743188   2532252     63.22    526784   2695144       576
+
+05:54:43        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:44        all     82.32      0.00     17.68      0.00      0.00      0.00
+
+05:54:43    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:44       311944   1862628   1565012     39.07     60548   1743196   2532252     63.22    526792   2695196       608
+
+05:54:44        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:45        all     85.50      0.00     14.50      0.00      0.00      0.00
+
+05:54:44    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:45       312584   1863276   1564348     39.05     60548   1743212   2532252     63.22    526792   2695132       448
+
+05:54:45        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:46        all     89.05      0.00     10.95      0.00      0.00      0.00
+
+05:54:45    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:46       313008   1863716   1563916     39.04     60548   1743220   2532252     63.22    526792   2695152       528
+
+05:54:46        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:47        all     88.00      0.00     12.00      0.00      0.00      0.00
+
+05:54:46    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:47       312672   1863384   1564240     39.05     60548   1743224   2532252     63.22    526792   2695156       616
+
+05:54:47        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:48        all     85.15      0.00     13.37      0.00      0.99      0.50
+
+05:54:47    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:48       312344   1863064   1564560     39.06     60548   1743232   2532252     63.22    526792   2695168       448
+
+05:54:48        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:49        all     86.07      0.00     13.93      0.00      0.00      0.00
+
+05:54:48    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:49       312344   1863112   1564496     39.06     60556   1743240   2532252     63.22    526800   2695176       568
+
+05:54:49        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:50        all     84.92      0.00     15.08      0.00      0.00      0.00
+
+05:54:49    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:50       311364   1862140   1565456     39.08     60556   1743248   2536864     63.33    526800   2696788       456
+
+05:54:50        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:51        all     82.50      0.00     17.50      0.00      0.00      0.00
+
+05:54:50    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:51       310144   1860936   1566644     39.11     60560   1743260   2536864     63.33    526804   2696804        60
+
+05:54:51        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:52        all     82.91      0.00     17.09      0.00      0.00      0.00
+
+05:54:51    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:52       309164   1859964   1567632     39.13     60560   1743268   2536864     63.33    526804   2696812       148
+
+05:54:52        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:53        all     84.08      0.00     15.92      0.00      0.00      0.00
+
+05:54:52    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:53       310444   1861252   1566400     39.10     60560   1743276   2536864     63.33    526804   2696832       244
+
+05:54:53        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:54        all     84.92      0.00     15.08      0.00      0.00      0.00
+
+05:54:53    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:54       314392   1865208   1562444     39.01     60560   1743284   2536864     63.33    526804   2696840        88
+
+05:54:54        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:55        all     86.07      0.00     13.93      0.00      0.00      0.00
+
+05:54:54    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:55       318132   1868940   1558700     38.91     60560   1743296   2536864     63.33    526804   2696852       116
+
+05:54:55        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:56        all     84.50      0.00     15.50      0.00      0.00      0.00
+
+05:54:55    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:56       321952   1872764   1554860     38.82     60564   1743308   2536864     63.33    526808   2696868       248
+
+05:54:56        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:57        all     86.43      0.00     13.57      0.00      0.00      0.00
+
+05:54:56    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:57       322924   1873744   1553904     38.79     60564   1743316   2536864     63.33    526808   2696884       144
+
+05:54:57        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:58        all     87.06      0.00     12.94      0.00      0.00      0.00
+
+05:54:57    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:58       323084   1873912   1553752     38.79     60564   1743324   2536864     63.33    526808   2696896       168
+
+05:54:58        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:54:59        all     84.85      0.00     15.15      0.00      0.00      0.00
+
+05:54:58    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:59       319736   1870572   1556976     38.87     60564   1743432   2541436     63.45    526808   2697204       256
+
+05:54:59        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:00        all     87.56      0.00     12.44      0.00      0.00      0.00
+
+05:54:59    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:00       319428   1870272   1557316     38.88     60564   1743340   2536864     63.33    526808   2696936       344
+
+05:55:00        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:01        all     86.93      0.00     13.07      0.00      0.00      0.00
+
+05:55:00    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:01       319296   1870140   1557428     38.88     60572   1743348   2536864     63.33    526816   2696944       144
+
+05:55:01        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:02        all     73.04      0.00     16.67      0.00      9.80      0.49
+
+05:55:01    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:02       305952   1856804   1570584     39.21     60576   1743352   2564572     64.02    526816   2717956       424
+
+05:55:02        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:03        all     80.60      0.00     15.42      0.00      3.98      0.00
+
+05:55:02    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:03       254068   1804928   1622324     40.50     60576   1743364   2623032     65.48    526828   2768904       600
+
+05:55:03        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:04        all     82.41      0.00     16.58      0.00      1.01      0.00
+
+05:55:03    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:04       185804   1749372   1677848     41.89     60576   1756076   2684308     67.01    526836   2838176       736
+
+05:55:04        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:05        all     86.57      0.00     10.95      0.00      2.49      0.00
+
+05:55:04    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:05       176272   1739992   1687108     42.12     60576   1756228   2688908     67.13    526840   2845192       448
+
+05:55:05        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:06        all     85.50      0.00     11.00      0.00      3.50      0.00
+
+05:55:05    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:06       176032   1739760   1687320     42.12     60576   1756236   2688908     67.13    526836   2845180       508
+
+05:55:06        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:07        all     90.95      0.00      8.54      0.00      0.50      0.00
+
+05:55:06    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:07       175544   1739276   1687796     42.13     60580   1756236   2688908     67.13    526836   2845188       392
+
+05:55:07        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:08        all     90.00      0.00      9.50      0.00      0.50      0.00
+
+05:55:07    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:08       175052   1738792   1688224     42.15     60580   1756244   2688908     67.13    526840   2845192       360
+
+05:55:08        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:09        all     91.00      0.00      9.00      0.00      0.00      0.00
+
+05:55:08    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:09       174564   1738308   1688712     42.16     60580   1756248   2688908     67.13    526840   2845196       444
+
+05:55:09        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:10        all     94.00      0.00      5.50      0.00      0.50      0.00
+
+05:55:09    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:10       174072   1737816   1689180     42.17     60580   1756252   2688908     67.13    526840   2845196       328
+
+05:55:10        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:11        all     91.04      0.00      8.46      0.00      0.50      0.00
+
+05:55:10    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:11       173592   1737356   1689680     42.18     60584   1756264   2688908     67.13    526844   2845200       348
+
+05:55:11        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:12        all     86.00      0.00     13.50      0.00      0.00      0.50
+
+05:55:11    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:12       267120   1830904   1596112     39.85     60588   1756264   2613868     65.25    526844   2774120       624
+
+05:55:12        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:13        all     88.38      0.00     11.62      0.00      0.00      0.00
+
+05:55:12    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:13       224536   1788368   1638656     40.91     60588   1756312   2666672     66.57    526844   2823860       700
+
+05:55:13        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:14        all     80.60      0.00     19.40      0.00      0.00      0.00
+
+05:55:13    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:14       223988   1789512   1637720     40.88     61240   1757252   2664928     66.53    529144   2822756       528
+
+05:55:14        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:15        all     88.00      0.00     11.50      0.00      0.50      0.00
+
+05:55:14    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:15       154436   1720196   1706952     42.61     61240   1757592   2737036     68.33    530892   2890508       620
+
+05:55:15        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:16        all     84.92      0.00     15.08      0.00      0.00      0.00
+
+05:55:15    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:16       203164   1768956   1658412     41.40     61240   1757612   2650668     66.17    530900   2811544       504
+
+05:55:16        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:17        all     86.93      0.00     13.07      0.00      0.00      0.00
+
+05:55:16    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:17       203480   1769324   1658116     41.39     61240   1757664   2650668     66.17    530904   2811644       732
+
+05:55:17        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:18        all     88.56      0.00     10.95      0.00      0.50      0.00
+
+05:55:17    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:18       203384   1769236   1658132     41.39     61240   1757672   2650668     66.17    530904   2811656       804
+
+05:55:18        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:19        all     82.41      0.00     17.59      0.00      0.00      0.00
+
+05:55:18    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:19       203568   1769428   1658108     41.39     61240   1757680   2650668     66.17    530904   2811664       892
+
+05:55:19        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:20        all     85.50      0.00     14.50      0.00      0.00      0.00
+
+05:55:19    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:20       201220   1767084   1660480     41.45     61240   1757684   2650668     66.17    530904   2811672       712
+
+05:55:20        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:21        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:55:20    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:21       201004   1766880   1660732     41.46     61240   1757696   2650668     66.17    530904   2811688       704
+
+05:55:21        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:22        all     86.50      0.00     13.50      0.00      0.00      0.00
+
+05:55:21    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:22       201116   1767000   1660636     41.46     61248   1757696   2650668     66.17    530904   2811700       684
+
+05:55:22        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:23        all     85.43      0.00     14.57      0.00      0.00      0.00
+
+05:55:22    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:23       199456   1765356   1662320     41.50     61248   1757712   2652404     66.22    530912   2812608       596
+
+05:55:23        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:24        all     85.07      0.00     13.93      0.00      0.00      1.00
+
+05:55:23    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:24       198204   1764112   1663560     41.53     61248   1757720   2652404     66.22    530924   2812696       632
+
+05:55:24        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:25        all     85.07      0.00     14.93      0.00      0.00      0.00
+
+05:55:24    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:25       197760   1763684   1663976     41.54     61248   1757736   2652404     66.22    530924   2812704       728
+
+05:55:25        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:26        all     84.92      0.00     15.08      0.00      0.00      0.00
+
+05:55:25    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:26       196208   1762140   1665560     41.58     61248   1757744   2652404     66.22    530924   2812720       616
+
+05:55:26        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:27        all     85.07      0.00     14.93      0.00      0.00      0.00
+
+05:55:26    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:27       194776   1760732   1667036     41.62     61252   1757748   2652404     66.22    530924   2812728       648
+
+05:55:27        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:28        all     85.43      0.00     14.57      0.00      0.00      0.00
+
+05:55:27    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:28       193568   1759536   1668208     41.65     61252   1757760   2652404     66.22    530928   2812740       736
+
+05:55:28        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:29        all     84.92      0.00     15.08      0.00      0.00      0.00
+
+05:55:28    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:29       190652   1756628   1671076     41.72     61252   1757772   2656308     66.31    530932   2814608       824
+
+05:55:29        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:30        all     86.50      0.00     13.50      0.00      0.00      0.00
+
+05:55:29    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:30       192028   1758012   1669712     41.68     61252   1757776   2652404     66.22    530932   2812824       740
+
+05:55:30        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:31        all     88.44      0.00     11.56      0.00      0.00      0.00
+
+05:55:30    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:31       190152   1756148   1671580     41.73     61252   1757788   2652404     66.22    530928   2812776       832
+
+05:55:31        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:32        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:55:31    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:32       189564   1755552   1672200     41.75     61252   1757796   2652404     66.22    530928   2812812       948
+
+05:55:32        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:33        all     84.58      0.00     15.42      0.00      0.00      0.00
+
+05:55:32    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:33       188520   1754516   1673220     41.77     61252   1757804   2652404     66.22    530928   2812824       848
+
+05:55:33        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:34        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:55:33    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:34       187560   1753564   1674188     41.80     61252   1757812   2652404     66.22    530928   2812832       936
+
+05:55:34        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:35        all     84.50      0.00     15.50      0.00      0.00      0.00
+
+05:55:34    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:35       188392   1754404   1673340     41.77     61252   1757824   2652404     66.22    530928   2812844      1016
+
+05:55:35        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:36        all     85.50      0.00     14.50      0.00      0.00      0.00
+
+05:55:35    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:36       189100   1755120   1672664     41.76     61256   1757824   2652404     66.22    530928   2812852       644
+
+05:55:36        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:37        all     83.33      0.00     16.67      0.00      0.00      0.00
+
+05:55:36    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:37       188108   1754140   1673660     41.78     61256   1757836   2652384     66.22    530932   2812856       540
+
+05:55:37        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:38        all     86.07      0.00     13.93      0.00      0.00      0.00
+
+05:55:37    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:38       186552   1752592   1675236     41.82     61256   1757844   2652384     66.22    530932   2812864       628
+
+05:55:38        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:39        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:55:38    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:39       185416   1751464   1676372     41.85     61256   1757852   2652404     66.22    530932   2812884       516
+
+05:55:39        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:40        all     88.00      0.00     12.00      0.00      0.00      0.00
+
+05:55:39    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:40       184220   1750276   1677564     41.88     61256   1757860   2652404     66.22    530932   2812892       548
+
+05:55:40        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:41        all     86.57      0.00     13.43      0.00      0.00      0.00
+
+05:55:40    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:41       183312   1749380   1678516     41.90     61260   1757868   2652404     66.22    530932   2812908       644
+
+05:55:41        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:42        all     87.37      0.00     12.63      0.00      0.00      0.00
+
+05:55:41    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:42       182184   1748260   1679720     41.93     61260   1757876   2652404     66.22    530936   2812912       368
+
+05:55:42        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:43        all     81.28      0.00     18.23      0.00      0.49      0.00
+
+05:55:42    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:43       181332   1747416   1680576     41.95     61260   1757884   2652404     66.22    530936   2812924       108
+
+05:55:43        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:44        all     88.44      0.00     11.06      0.00      0.50      0.00
+
+05:55:43    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:44       180444   1746536   1681532     41.98     61260   1757892   2652404     66.22    530936   2812932       188
+
+05:55:44        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:45        all     86.57      0.00     13.43      0.00      0.00      0.00
+
+05:55:44    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:45       179024   1745124   1682940     42.01     61260   1757904   2652404     66.22    530936   2812932       272
+
+05:55:45        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:46        all     81.91      0.00     18.09      0.00      0.00      0.00
+
+05:55:45    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:46       178060   1744172   1683984     42.04     61268   1757904   2652404     66.22    530936   2812956       104
+
+05:55:46        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:47        all     85.00      0.00     15.00      0.00      0.00      0.00
+
+05:55:46    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:47       176856   1742984   1685172     42.07     61268   1757920   2652404     66.22    530944   2812964       132
+
+05:55:47        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:48        all     83.92      0.00     16.08      0.00      0.00      0.00
+
+05:55:47    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:48       175932   1742068   1686128     42.09     61268   1757928   2652404     66.22    530944   2812976       184
+
+05:55:48        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:49        all     86.50      0.00     13.50      0.00      0.00      0.00
+
+05:55:48    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:49       174492   1740636   1687592     42.13     61268   1757936   2652404     66.22    530944   2812992       140
+
+05:55:49        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:50        all     85.64      0.00     13.86      0.00      0.00      0.50
+
+05:55:49    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:50       173352   1739508   1688780     42.16     61268   1757948   2652404     66.22    530944   2813008       232
+
+05:55:50        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:51        all     84.50      0.00     15.50      0.00      0.00      0.00
+
+05:55:50    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:51       171176   1737344   1690928     42.21     61276   1757952   2656308     66.31    530944   2814824       324
+
+05:55:51        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:52        all     84.00      0.00     16.00      0.00      0.00      0.00
+
+05:55:51    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:52       168748   1734932   1693372     42.27     61276   1757968   2660212     66.41    530956   2816708       140
+
+05:55:52        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:53        all     83.84      0.00     15.66      0.51      0.00      0.00
+
+05:55:52    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:53       167412   1735504   1692724     42.26     61300   1759852   2660936     66.43    531040   2819492       300
+
+05:55:53        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:54        all     84.50      0.00     15.50      0.00      0.00      0.00
+
+05:55:53    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:54       167300   1735484   1692788     42.26     61300   1759916   2657032     66.33    531044   2817788       404
+
+05:55:54        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:55        all     85.00      0.00     14.50      0.00      0.00      0.50
+
+05:55:54    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:55       166520   1734712   1693532     42.28     61300   1759924   2657032     66.33    531044   2817780       292
+
+05:55:55        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:56        all     84.42      0.00     15.58      0.00      0.00      0.00
+
+05:55:55    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:56       165980   1734184   1693988     42.29     61308   1760028   2657032     66.33    531044   2817900       428
+
+05:55:56        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:57        all     83.00      0.00     17.00      0.00      0.00      0.00
+
+05:55:56    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:57       166208   1734560   1693760     42.28     61308   1760076   2657032     66.33    531056   2818204       544
+
+05:55:57        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:58        all     83.58      0.00     16.42      0.00      0.00      0.00
+
+05:55:57    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:58       165328   1733888   1694364     42.30     61432   1760260   2657032     66.33    531156   2818420       416
+
+05:55:58        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:55:59        all     84.00      0.00     15.50      0.00      0.50      0.00
+
+05:55:58    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:59       164920   1733824   1694524     42.30     61432   1760488   2657212     66.34    531188   2819020       444
+
+05:55:59        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:00        all     84.85      0.00     15.15      0.00      0.00      0.00
+
+05:55:59    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:00       165292   1734228   1694280     42.30     61432   1760520   2657212     66.34    531200   2819248       532
+
+05:56:00        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:01        all     86.50      0.00     13.50      0.00      0.00      0.00
+
+05:56:00    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:01       164676   1733720   1694792     42.31     61432   1760628   2657212     66.34    531200   2819368       620
+
+05:56:01        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:02        all     84.50      0.00     15.00      0.00      0.50      0.00
+
+05:56:01    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:02       161252   1730376   1698004     42.39     61436   1760704   2684920     67.03    531208   2840984       560
+
+05:56:02        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:03        all     80.60      0.00     18.91      0.00      0.50      0.00
+
+05:56:02    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:03       155024   1724152   1704000     42.54     61436   1760712   2710124     67.66    531220   2859636       684
+
+05:56:03        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:04        all     84.65      0.00     15.35      0.00      0.00      0.00
+
+05:56:03    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:04       115548   1684712   1743352     43.52     61436   1760736   2749604     68.64    531228   2903296       792
+
+05:56:04        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:05        all     82.83      0.00     17.17      0.00      0.00      0.00
+
+05:56:04    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:05       172964   1726348   1701892     42.49     61380   1745028   2731816     68.20    528064   2871716       616
+
+05:56:05        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:06        all     85.07      0.00     14.43      0.00      0.00      0.50
+
+05:56:05    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:06       181304   1734692   1693672     42.28     61380   1745032   2650352     66.16    528264   2803940       700
+
+05:56:06        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:07        all     86.93      0.00     13.07      0.00      0.00      0.00
+
+05:56:06    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:07       180956   1734360   1694100     42.29     61388   1745032   2650352     66.16    528304   2803816       800
+
+05:56:07        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:08        all     85.43      0.00     14.57      0.00      0.00      0.00
+
+05:56:07    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:08       181028   1734420   1694044     42.29     61388   1745036   2650352     66.16    528304   2803824       676
+
+05:56:08        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:09        all     82.09      0.00     17.41      0.00      0.50      0.00
+
+05:56:08    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:09       181376   1734776   1693688     42.28     61388   1745044   2650352     66.16    528304   2803832       708
+
+05:56:09        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:10        all     87.56      0.00     12.44      0.00      0.00      0.00
+
+05:56:09    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:10       181096   1734504   1693968     42.29     61388   1745052   2650352     66.16    528304   2803844       796
+
+05:56:10        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:11        all     81.50      0.00     18.50      0.00      0.00      0.00
+
+05:56:10    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:11       181020   1734440   1694108     42.29     61388   1745064   2650352     66.16    528304   2803856       688
+
+05:56:11        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:12        all     83.84      0.00     16.16      0.00      0.00      0.00
+
+05:56:11    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:12       181276   1734712   1693836     42.29     61396   1745072   2650352     66.16    528312   2803868       732
+
+05:56:12        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:13        all     84.16      0.00     15.35      0.00      0.00      0.50
+
+05:56:12    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:13       181656   1735100   1693504     42.28     61396   1745080   2650352     66.16    528312   2803876       816
+
+05:56:13        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:14        all     87.44      0.00     12.56      0.00      0.00      0.00
+
+05:56:13    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:14       181848   1735296   1693296     42.27     61396   1745084   2650352     66.16    528312   2803884       896
+
+05:56:14        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:15        all     85.00      0.00     15.00      0.00      0.00      0.00
+
+05:56:14    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:15       181100   1734556   1694044     42.29     61396   1745092   2650352     66.16    528312   2803892       736
+
+05:56:15        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:16        all     84.00      0.00     16.00      0.00      0.00      0.00
+
+05:56:15    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:16       181296   1734760   1693848     42.29     61396   1745100   2650352     66.16    528312   2803820       824
+
+05:56:16        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:17        all     86.14      0.00     13.86      0.00      0.00      0.00
+
+05:56:16    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:17       181584   1735064   1693564     42.28     61404   1745108   2650352     66.16    528320   2803836       708
+
+05:56:17        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:18        all     82.83      0.00     17.17      0.00      0.00      0.00
+
+05:56:17    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:18       181452   1734940   1693688     42.28     61404   1745116   2650352     66.16    528320   2803844       356
+
+05:56:18        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:19        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:56:18    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:19       181596   1735092   1693500     42.28     61404   1745124   2650352     66.16    528320   2803856       452
+
+05:56:19        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:20        all     88.50      0.00     11.50      0.00      0.00      0.00
+
+05:56:19    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:20       181472   1734976   1693600     42.28     61404   1745132   2650352     66.16    528320   2803864       532
+
+05:56:20        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:21        all     84.16      0.00     15.84      0.00      0.00      0.00
+
+05:56:20    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:21       181472   1734984   1693808     42.28     61404   1745140   2650352     66.16    528320   2803876       364
+
+05:56:21        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:22        all     86.87      0.00     13.13      0.00      0.00      0.00
+
+05:56:21    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:22       181412   1734940   1693852     42.29     61412   1745148   2650352     66.16    528328   2803884       488
+
+05:56:22        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:23        all     85.64      0.00     13.86      0.00      0.50      0.00
+
+05:56:22    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:23       181680   1735216   1693596     42.28     61412   1745156   2650352     66.16    528328   2803900       552
+
+05:56:23        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:24        all     85.50      0.00     14.50      0.00      0.00      0.00
+
+05:56:23    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:24       181552   1735080   1693704     42.28     61412   1745164   2650352     66.16    528328   2803912       148
+
+05:56:24        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:25        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:56:24    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:25       181388   1734924   1693880     42.29     61412   1745176   2650352     66.16    528328   2803920       196
+
+05:56:25        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:26        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:56:25    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:26       181252   1734800   1694056     42.29     61412   1745184   2650352     66.16    528328   2803936       284
+
+05:56:26        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:27        all     82.00      0.00     18.00      0.00      0.00      0.00
+
+05:56:26    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:27       181296   1734856   1694004     42.29     61416   1745192   2650352     66.16    528332   2803944       192
+
+05:56:27        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:28        all     83.42      0.00     16.58      0.00      0.00      0.00
+
+05:56:27    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:28       181500   1735068   1693792     42.28     61416   1745200   2650352     66.16    528332   2803956       148
+
+05:56:28        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:29        all     86.07      0.00     13.93      0.00      0.00      0.00
+
+05:56:28    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:29       213336   1750412   1678448     41.90     61432   1728892   2650352     66.16    528332   2787664       124
+
+05:56:29        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:30        all     87.94      0.00     12.06      0.00      0.00      0.00
+
+05:56:29    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:30       208912   1745920   1682988     42.01     61432   1728832   2650352     66.16    528356   2787584       152
+
+05:56:30        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:31        all     83.17      0.00     16.34      0.00      0.50      0.00
+
+05:56:30    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:31       205512   1742528   1686356     42.10     61432   1728844   2650352     66.16    528356   2787592       164
+
+05:56:31        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:32        all     86.50      0.00     13.50      0.00      0.00      0.00
+
+05:56:31    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:32       201648   1738672   1690176     42.19     61432   1728848   2650352     66.16    528356   2787604       168
+
+05:56:32        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:33        all     87.37      0.00     12.63      0.00      0.00      0.00
+
+05:56:32    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:33       198320   1735352   1693536     42.28     61432   1728856   2650352     66.16    528356   2787628       292
+
+05:56:33        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:34        all     85.07      0.00     14.93      0.00      0.00      0.00
+
+05:56:33    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:34       197948   1734988   1693912     42.29     61432   1728864   2650352     66.16    528356   2787640       300
+
+05:56:34        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:35        all     84.42      0.00     15.58      0.00      0.00      0.00
+
+05:56:34    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:35       197740   1734788   1694076     42.29     61432   1728872   2650352     66.16    528356   2787648       312
+
+05:56:35        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:36        all     86.07      0.00     13.93      0.00      0.00      0.00
+
+05:56:35    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:36       198616   1735712   1693140     42.27     61432   1728888   2650352     66.16    528356   2787644       400
+
+05:56:36        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:37        all     85.93      0.00     14.07      0.00      0.00      0.00
+
+05:56:36    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:37       199116   1736224   1692688     42.26     61432   1728900   2650352     66.16    528356   2787668       412
+
+05:56:37        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:38        all     81.50      0.00     18.00      0.00      0.00      0.50
+
+05:56:37    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:38       199104   1736216   1692696     42.26     61432   1728904   2650352     66.16    528356   2787676       456
+
+05:56:38        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:39        all     86.07      0.00     13.93      0.00      0.00      0.00
+
+05:56:38    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:39       198632   1735736   1693176     42.27     61436   1728908   2650352     66.16    528356   2787688       456
+
+05:56:39        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:40        all     87.06      0.00     12.94      0.00      0.00      0.00
+
+05:56:39    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:40       196304   1733404   1695568     42.33     61436   1728920   2654256     66.26    528364   2789548       472
+
+05:56:40        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:41        all     85.35      0.00     14.65      0.00      0.00      0.00
+
+05:56:40    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:41       198028   1735136   1693832     42.29     61436   1728928   2650352     66.16    528364   2787752       480
+
+05:56:41        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:42        all     88.06      0.00     11.44      0.00      0.50      0.00
+
+05:56:41    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:42       198728   1735848   1693144     42.27     61436   1728940   2650352     66.16    528360   2787720       524
+
+05:56:42        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:43        all     83.50      0.00     16.50      0.00      0.00      0.00
+
+05:56:42    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:43       198800   1735928   1693068     42.27     61436   1728948   2650352     66.16    528360   2787732       528
+
+05:56:43        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:44        all     82.41      0.00     17.59      0.00      0.00      0.00
+
+05:56:43    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:44       198724   1735856   1693140     42.27     61436   1728952   2650352     66.16    528360   2787736       528
+
+05:56:44        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:45        all     87.56      0.00     12.44      0.00      0.00      0.00
+
+05:56:44    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:45       198316   1735460   1693540     42.28     61440   1728960   2650352     66.16    528364   2787992       536
+
+05:56:45        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:46        all     84.34      0.00     15.66      0.00      0.00      0.00
+
+05:56:45    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:46       197640   1734792   1694200     42.29     61440   1728972   2650352     66.16    528364   2787996       548
+
+05:56:46        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:47        all     82.00      0.00     18.00      0.00      0.00      0.00
+
+05:56:46    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:47       197956   1735120   1693844     42.29     61440   1728980   2650352     66.16    528364   2788020       552
+
+05:56:47        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:48        all     83.08      0.00     16.92      0.00      0.00      0.00
+
+05:56:47    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:48       198644   1735816   1693216     42.27     61440   1728988   2650352     66.16    528364   2788028       560
+
+05:56:48        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:49        all     81.00      0.00     19.00      0.00      0.00      0.00
+
+05:56:48    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:49       198864   1736060   1692972     42.26     61440   1728996   2650352     66.16    528364   2788040       568
+
+05:56:49        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:50        all     87.00      0.00     13.00      0.00      0.00      0.00
+
+05:56:49    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:50       198236   1735444   1693592     42.28     61444   1729004   2650352     66.16    528368   2788048       576
+
+05:56:50        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:51        all     82.50      0.00     17.50      0.00      0.00      0.00
+
+05:56:50    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:51       197792   1734988   1694008     42.29     61444   1729008   2650352     66.16    528368   2788056       580
+
+05:56:51        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:52        all     85.64      0.00     13.86      0.00      0.00      0.50
+
+05:56:51    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:52       197668   1734876   1694152     42.29     61444   1729020   2650352     66.16    528368   2788068       492
+
+05:56:52        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:53        all     82.50      0.00     17.50      0.00      0.00      0.00
+
+05:56:52    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:53       197696   1734908   1694124     42.29     61444   1729040   2650352     66.16    528376   2788084       488
+
+05:56:53        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:54        all     84.50      0.00     15.00      0.00      0.50      0.00
+
+05:56:53    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:54       197608   1734828   1694248     42.30     61444   1729048   2650352     66.16    528376   2788096       480
+
+05:56:54        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:55        all     85.00      0.00     15.00      0.00      0.00      0.00
+
+05:56:54    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:55       197668   1734904   1694132     42.29     61448   1729060   2650352     66.16    528380   2788108       528
+
+05:56:55        CPU     %user     %nice   %system   %iowait    %steal     %idle
+05:56:56        all     83.50      0.00     16.50      0.00      0.00      0.00
+
+05:56:55    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:56       227796   1765040   1664076     41.54     61448   1729068   2621940     65.46    528380   2763412       536

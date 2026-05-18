@@ -1,0 +1,51 @@
+This is ApacheBench, Version 2.3 <$Revision: 1879490 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+
+
+Server Software:        nginx/1.18.0
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /api/v1/benchmark/users
+Document Length:        77 bytes
+
+Concurrency Level:      50
+Time taken for tests:   33.498 seconds
+Complete requests:      500
+Failed requests:        0
+Total transferred:      153000 bytes
+Total body sent:        112000
+HTML transferred:       38500 bytes
+Requests per second:    14.93 [#/sec] (mean)
+Time per request:       3349.771 [ms] (mean)
+Time per request:       66.995 [ms] (mean, across all concurrent requests)
+Transfer rate:          4.46 [Kbytes/sec] received
+                        3.27 kb/s sent
+                        7.73 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.8      0       4
+Processing:   171 3171 521.1   3284    3966
+Waiting:      167 3171 521.2   3284    3966
+Total:        171 3171 520.5   3284    3968
+
+Percentage of the requests served within a certain time (ms)
+  50%   3284
+  66%   3344
+  75%   3390
+  80%   3414
+  90%   3485
+  95%   3554
+  98%   3647
+  99%   3675
+ 100%   3968 (longest request)

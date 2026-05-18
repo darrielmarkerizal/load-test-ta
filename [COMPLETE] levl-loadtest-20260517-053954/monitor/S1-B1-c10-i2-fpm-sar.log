@@ -1,0 +1,43 @@
+Linux 5.15.0-171-generic (LEVL-VPS) 	05/17/26 	_x86_64_	(2 CPU)
+
+06:13:37        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:38        all     80.50      0.00     10.50      1.00      0.50      7.50
+
+06:13:37    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:38       138968   1824896   1602248     40.00     62792   1878304   2602188     64.96    531708   2908524    158132
+
+06:13:38        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:39        all     85.79      0.00     13.20      0.00      0.00      1.02
+
+06:13:38    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:39       130736   1793464   1633620     40.78     62472   1855496   2654444     66.27    531856   2908276    165648
+
+06:13:39        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:40        all     77.61      0.00     20.40      0.50      0.00      1.49
+
+06:13:39    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:40       117500   1771960   1654956     41.31     62096   1847672   2699944     67.40    532040   2920732     86840
+
+06:13:40        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:41        all     83.25      0.00     14.72      0.00      0.00      2.03
+
+06:13:40    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:41       129060   1780576   1646424     41.10     61656   1844996   2690380     67.16    532344   2912800    104064
+
+06:13:41        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:42        all     83.50      0.00     14.00      0.00      0.50      2.00
+
+06:13:41    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:42       130472   1783768   1643204     41.02     61440   1846960   2649832     66.15    532336   2897388    116644
+
+06:13:42        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:43        all     83.84      0.00     14.14      0.00      0.51      1.52
+
+06:13:42    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:43       147724   1799972   1626768     40.61     61376   1846212   2657704     66.35    532856   2897636    132584
+
+06:13:43        CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:13:44        all     83.42      0.00     14.57      0.00      0.00      2.01
+
+06:13:43    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:13:44       122408   1771800   1655076     41.32     61332   1843332   2682480     66.97    533040   2908320    148652
